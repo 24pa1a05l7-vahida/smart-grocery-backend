@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Grocery Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Smart Grocery 🛒</div>
+    <div class="nav-right">
+        <a href="cart.html" class="cart-link">
+            Cart 🛍
+            <span id="cart-count" class="cart-badge">0</span>
+        </a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Fresh Groceries Delivered</h1>
+    <p>Best Quality • Fast Delivery • Affordable Prices</p>
+</div>
+
+<!-- PRODUCTS -->
+<div class="product-container">
+
+<!-- 1 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/apple.jpg">
+<span class="price-badge">₹50</span>
+</div>
+<h3>Apple</h3>
+<button onclick="addStaticToCart('Apple',50)">Add to Cart</button>
+</div>
+
+<!-- 2 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/banana.jpg">
+<span class="price-badge">₹40</span>
+</div>
+<h3>Banana</h3>
+<button onclick="addStaticToCart('Banana',40)">Add to Cart</button>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/tomato.jpg">
+<span class="price-badge">₹30</span>
+</div>
+<h3>Tomato</h3>
+<button onclick="addStaticToCart('Tomato',30)">Add to Cart</button>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/carrot.jpg">
+<span class="price-badge">₹35</span>
+</div>
+<h3>Carrot</h3>
+<button onclick="addStaticToCart('Carrot',35)">Add to Cart</button>
+</div>
+
+<!-- 5 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/onion.jpg">
+<span class="price-badge">₹25</span>
+</div>
+<h3>Onion</h3>
+<button onclick="addStaticToCart('Onion',25)">Add to Cart</button>
+</div>
+
+<!-- 6 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/potato.jpg">
+<span class="price-badge">₹30</span>
+</div>
+<h3>Potato</h3>
+<button onclick="addStaticToCart('Potato',30)">Add to Cart</button>
+</div>
+
+<!-- 7 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/milk.jpg">
+<span class="price-badge">₹60</span>
+</div>
+<h3>Milk</h3>
+<button onclick="addStaticToCart('Milk',60)">Add to Cart</button>
+</div>
+
+<!-- 8 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/bread.jpg">
+<span class="price-badge">₹45</span>
+</div>
+<h3>Bread</h3>
+<button onclick="addStaticToCart('Bread',45)">Add to Cart</button>
+</div>
+
+<!-- 9 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/eggs.jpg">
+<span class="price-badge">₹70</span>
+</div>
+<h3>Eggs</h3>
+<button onclick="addStaticToCart('Eggs',70)">Add to Cart</button>
+</div>
+
+<!-- 10 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/rice.jpg">
+<span class="price-badge">₹80</span>
+</div>
+<h3>Rice</h3>
+<button onclick="addStaticToCart('Rice',80)">Add to Cart</button>
+</div>
+
+<!-- 11 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/sugar.jpg">
+<span class="price-badge">₹55</span>
+</div>
+<h3>Sugar</h3>
+<button onclick="addStaticToCart('Sugar',55)">Add to Cart</button>
+</div>
+
+<!-- 12 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/spinach.jpg">
+<span class="price-badge">₹20</span>
+</div>
+<h3>Spinach</h3>
+<button onclick="addStaticToCart('Spinach',20)">Add to Cart</button>
+</div>
+
+<!-- 13 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/orange.jpg">
+<span class="price-badge">₹60</span>
+</div>
+<h3>Orange</h3>
+<button onclick="addStaticToCart('Orange',60)">Add to Cart</button>
+</div>
+
+<!-- 14 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/chicken.jpg">
+<span class="price-badge">₹220</span>
+</div>
+<h3>Chicken</h3>
+<button onclick="addStaticToCart('Chicken',220)">Add to Cart</button>
+</div>
+
+<!-- 15 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/cheese.jpg">
+<span class="price-badge">₹120</span>
+</div>
+<h3>Cheese</h3>
+<button onclick="addStaticToCart('Cheese',120)">Add to Cart</button>
+</div>
+
+<!-- 16 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/cabbage.jpg">
+<span class="price-badge">₹30</span>
+</div>
+<h3>Cabbage</h3>
+<button onclick="addStaticToCart('Cabbage',30)">Add to Cart</button>
+</div>
+
+<!-- 17 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/capsicum.jpg">
+<span class="price-badge">₹40</span>
+</div>
+<h3>Capsicum</h3>
+<button onclick="addStaticToCart('Capsicum',40)">Add to Cart</button>
+</div>
+
+<!-- 18 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/yogurt.jpg">
+<span class="price-badge">₹50</span>
+</div>
+<h3>Yogurt</h3>
+<button onclick="addStaticToCart('Yogurt',50)">Add to Cart</button>
+</div>
+
+<!-- 19 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/butter.jpg">
+<span class="price-badge">₹65</span>
+</div>
+<h3>Butter</h3>
+<button onclick="addStaticToCart('Butter',65)">Add to Cart</button>
+</div>
+
+<!-- 20 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/mango.jpg">
+<span class="price-badge">₹90</span>
+</div>
+<h3>Mango</h3>
+<button onclick="addStaticToCart('Mango',90)">Add to Cart</button>
+</div>
+
+<!-- 21 -->
+<div class="card">
+<div class="image-wrapper">
+<img src="images/watermelon.jpg">
+<span class="price-badge">₹100</span>
+</div>
+<h3>Watermelon</h3>
+<button onclick="addStaticToCart('Watermelon',100)">Add to Cart</button>
+</div>
+
+</div>
+
+<script>
+function addStaticToCart(name, price) {
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+const existing = cart.find(item => item.name === name);
+if (existing) existing.quantity += 1;
+else cart.push({ name, price, quantity: 1 });
+localStorage.setItem("cart", JSON.stringify(cart));
+updateCartCount();
+}
+
+function updateCartCount() {
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let totalQty = 0;
+cart.forEach(item => totalQty += item.quantity);
+document.getElementById("cart-count").innerText = totalQty;
+}
+
+updateCartCount();
+</script>
+
+</body>
+</html>
